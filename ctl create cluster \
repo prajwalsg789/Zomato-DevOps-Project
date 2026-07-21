@@ -1,0 +1,88 @@
+{
+    "clusterVersions": [
+        {
+            "clusterVersion": "1.36",
+            "clusterType": "eks",
+            "defaultPlatformVersion": "eks.7",
+            "defaultVersion": true,
+            "releaseDate": "2026-06-02T00:00:00+00:00",
+            "endOfStandardSupportDate": "2027-08-02T00:00:00+00:00",
+            "endOfExtendedSupportDate": "2028-08-02T00:00:00+00:00",
+            "status": "STANDARD_SUPPORT",
+            "versionStatus": "STANDARD_SUPPORT",
+            "kubernetesPatchVersion": "1.36.2"
+        },
+        {
+            "clusterVersion": "1.35",
+            "clusterType": "eks",
+            "defaultPlatformVersion": "eks.18",
+            "defaultVersion": false,
+            "releaseDate": "2026-01-27T00:00:00+00:00",
+            "endOfStandardSupportDate": "2027-03-27T00:00:00+00:00",
+            "endOfExtendedSupportDate": "2028-03-27T00:00:00+00:00",
+            "status": "STANDARD_SUPPORT",
+            "versionStatus": "STANDARD_SUPPORT",
+            "kubernetesPatchVersion": "1.35.6"
+        },
+        {
+            "clusterVersion": "1.34",
+            "clusterType": "eks",
+            "defaultPlatformVersion": "eks.28",
+            "defaultVersion": false,
+            "releaseDate": "2025-10-02T00:00:00+00:00",
+            "endOfStandardSupportDate": "2026-12-02T00:00:00+00:00",
+            "endOfExtendedSupportDate": "2027-12-02T00:00:00+00:00",
+            "status": "STANDARD_SUPPORT",
+            "versionStatus": "STANDARD_SUPPORT",
+            "kubernetesPatchVersion": "1.34.9"
+        },
+        {
+            "clusterVersion": "1.33",
+            "clusterType": "eks",
+            "defaultPlatformVersion": "eks.42",
+            "defaultVersion": false,
+            "releaseDate": "2025-05-29T00:00:00+00:00",
+            "endOfStandardSupportDate": "2026-07-29T00:00:00+00:00",
+            "endOfExtendedSupportDate": "2027-07-29T00:00:00+00:00",
+            "status": "STANDARD_SUPPORT",
+            "versionStatus": "STANDARD_SUPPORT",
+            "kubernetesPatchVersion": "1.33.13"
+        },
+        {
+            "clusterVersion": "1.32",
+            "clusterType": "eks",
+            "defaultPlatformVersion": "eks.49",
+            "defaultVersion": false,
+            "releaseDate": "2025-01-23T00:00:00+00:00",
+            "endOfStandardSupportDate": "2026-03-23T00:00:00+00:00",
+            "endOfExtendedSupportDate": "2027-03-23T00:00:00+00:00",
+            "status": "EXTENDED_SUPPORT",
+            "versionStatus": "EXTENDED_SUPPORT",
+            "kubernetesPatchVersion": "1.32.13"
+        },
+        {
+            "clusterVersion": "1.31",
+            "clusterType": "eks",
+            "defaultPlatformVersion": "eks.65",
+            "defaultVersion": false,
+            "releaseDate": "2024-09-26T00:00:00+00:00",
+            "endOfStandardSupportDate": "2025-11-26T00:00:00+00:00",
+            "endOfExtendedSupportDate": "2026-11-26T00:00:00+00:00",
+            "status": "EXTENDED_SUPPORT",
+            "versionStatus": "EXTENDED_SUPPORT",
+            "kubernetesPatchVersion": "1.31.14"
+        },
+        {
+            "clusterVersion": "1.30",
+            "clusterType": "eks",
+            "defaultPlatformVersion": "eks.73",
+            "defaultVersion": false,
+            "releaseDate": "2024-05-23T00:00:00+00:00",
+            "endOfStandardSupportDate": "2025-07-23T00:00:00+00:00",
+            "endOfExtendedSupportDate": "2026-07-23T00:00:00+00:00",
+            "status": "EXTENDED_SUPPORT",
+            "versionStatus": "EXTENDED_SUPPORT",
+            "kubernetesPatchVersion": "1.30.14"
+        }
+    ]
+}
